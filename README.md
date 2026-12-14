@@ -1,4 +1,4 @@
-HQPRN
+#HQPRN
 HQPRN is a PyTorch implementation of the Hierarchical Query-Guided Prototype Reconstruction Network for transductive few-shot fine-grained image classification. The model combines multi-scale feature interaction (MFIM) with query-guided prototype refinement using the unlabeled query set of each episode.
 Repository layout
 Path	Contents
